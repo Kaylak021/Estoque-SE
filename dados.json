@@ -1,0 +1,86 @@
+[
+    {
+        "nome": "caneta",
+        "preco": 2.0,
+        "quantidade": 50,
+        "status": "ativo"
+    },
+    {
+        "nome": "estojo",
+        "preco": 12.0,
+        "quantidade": 25,
+        "status": "ativo"
+    },
+    {
+        "nome": "lapis",
+        "preco": 1.5,
+        "quantidade": 75,
+        "status": "ativo"
+    },
+    {
+        "nome": "pao frances",
+        "preco": 2.0,
+        "quantidade": 100,
+        "status": "ativo"
+    },
+    {
+        "nome": "cabo c",
+        "preco": 15.0,
+        "quantidade": 25,
+        "status": "ativo"
+    },
+    {
+        "nome": "cabo b",
+        "preco": 10.0,
+        "quantidade": 12,
+        "status": "ativo"
+    },
+    {
+        "nome": "iphone 12",
+        "preco": 1480.0,
+        "quantidade": 2,
+        "status": "ativo"
+    },
+    {
+        "nome": "iphone 18 promax",
+        "preco": 17128.0,
+        "quantidade": 1,
+        "status": "ativo"
+    },
+    {
+        "nome": "carregador portatil 25w",
+        "preco": 108.0,
+        "quantidade": 25,
+        "status": "ativo"
+    },
+    {
+        "nome": "mouse",
+        "preco": 12.0,
+        "quantidade": 1,
+        "status": "ativo"
+    },
+    {
+        "nome": "teclado",
+        "preco": 12.0,
+        "quantidade": 5,
+        "status": "ativo"
+    },
+    {
+        "nome": "toalha",
+        "preco": 14.0,
+        "quantidade": 12,
+        "status": "ativo"
+    },
+    {
+        "nome": "mesa gamer",
+        "preco": 248.0,
+        "quantidade": 5,
+        "status": "ativo"
+    },
+    {
+        "nome": "bola",
+        "preco": 13.0,
+        "quantidade": 4,
+        "status": "ativo"
+    }
+]
